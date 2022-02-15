@@ -16,3 +16,13 @@ $ adb -H <Windows Host IP Address> -P 5037 devices
 `
 $ export ADB_SERVER_SOCKET=tcp:$(cat /etc/resolv.conf | awk '/nameserver/ {print $2}'):5037
 `
+
+# Useful Commands
+* Install Application:
+`
+$ adb install -r -d -g <APK>
+`
+* Uninstall Application:
+`
+$ adb shell pm uninstall -k --user 0 <Package Name like org.tensorflow.lite.benchmark>
+`
