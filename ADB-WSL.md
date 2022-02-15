@@ -26,6 +26,10 @@ $ adb install -r -d -g <APK>
 `
 $ adb shell pm uninstall -k --user 0 <Package Name like org.tensorflow.lite.benchmark>
 `
+* List Processes:
+`
+$ adb shell ps
+`
 * Stop Application:
 `
 $ adb shell am force-stop <Package Name like org.tensorflow.lite.benchmark>
